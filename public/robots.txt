@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\n\nSitemap: https://a2z-tour.vercel.app/sitemap.xml\n

@@ -14,11 +14,13 @@ import Crysta from './Components/Crysta/Crysta'
 import Etios from './Components/Etios/Etios'
 import TukTuk from './Components/TukTuk/TukTuk'
 import Popup from './Components/Popup/Popup'
+import SEO from './Components/SEO/SEO'
 
 const App = () => {
   return (
     <BrowserRouter>
 
+      <SEO />
       <Navbar />
 
       <Popup />
